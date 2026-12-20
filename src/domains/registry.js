@@ -5,6 +5,7 @@ import { SyosetuAdapter } from "./sites/syosetu.js";
 import { ShukuAdapter } from "./sites/shuku.js";
 import { BanxiaAdapter } from "./sites/banxia.js";
 import { AO3Adapter } from "./sites/ao3.js";
+import { FreewebnovelAdapter } from "./sites/freewebnovel.js";
 
 // Fall back to use if nothing else matches
 import { FallbackGenericAdapter } from './sites/fallback-generic.js';
@@ -45,7 +46,8 @@ const ADAPTER_CLASSES = [
   ShukuAdapter,
   BanxiaAdapter,
   AO3Adapter,
-  JjwxcAdapter
+  JjwxcAdapter,
+  FreewebnovelAdapter
 ];
 
 /**
